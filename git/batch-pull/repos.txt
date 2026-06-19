@@ -1,0 +1,13 @@
+D:\dev\workspaces\git\his-java-dev\backend\hisbase-mediway
+D:\dev\workspaces\git\his-java-dev\backend\hisbasesv-mediway
+D:\dev\workspaces\git\his-java-dev\backend\hisbsp-mediway-boot
+D:\dev\workspaces\git\his-java-dev\backend\hiscf-mediway-boot
+D:\dev\workspaces\git\his-java-dev\backend\hiscfsv-mediway
+D:\dev\workspaces\git\his-java-dev\backend\hiscore-mediway-boot
+D:\dev\workspaces\git\his-java-dev\backend\hisbasesv-mediway
+D:\dev\workspaces\git\his-java-dev\backend\his-mediway-boot
+D:\dev\workspaces\git\his-java-dev\backend\his-mediway-parent
+D:\dev\workspaces\git\his-java-dev\backend\job-mediway-boot
+D:\dev\workspaces\git\his-java-dev\backend\hisctsv-mediway
+D:\dev\workspaces\git\his-java-dev\backend\hisct-mediway-boot
+D:\dev\workspaces\git\his-java-dev\hisfront
